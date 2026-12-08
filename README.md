@@ -169,6 +169,9 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 
+php artisan serve --host=127.0.0.1 --port=8000
+
+saymon.t@email.com
 
 docker compose exec app php artisan weather:backfill-open-meteo --all --dry-run
 
